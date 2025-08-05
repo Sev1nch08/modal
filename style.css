@@ -1,0 +1,39 @@
+body{
+    text-align: center;
+    background-image: url(/Снимок\ экрана\ 2025-03-15\ 151053.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+#mod{
+    padding: 10px 20px;
+    background-color: aqua;
+}
+.modal{
+    width: 600px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+}
+.hed{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#btn{
+    background-color: brown;
+    color: deeppink;
+    font-size: 25px;
+    border-radius: 5px;
+}
+.hidden{
+    display: none;
+}
+.owerflay{
+    background-color: rgb(0, 0, 0, 0.5) ;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    z-index: -1;
+}
